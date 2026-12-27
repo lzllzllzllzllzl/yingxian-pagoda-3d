@@ -62,7 +62,9 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #cfd6dc; fon
 #togglePanel { display: none; }
 
 .panel { position: absolute; top: 78px; bottom: 16px; display: flex; flex-direction: column; gap: 10px; }
-.panel.left { left: 16px; width: 296px; }
+.panel.left { left: 16px; width: 296px; overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; scrollbar-color: rgba(60, 40, 20, 0.3) transparent; padding-right: 2px; }
+.panel.left::-webkit-scrollbar { width: 6px; }
+.panel.left::-webkit-scrollbar-thumb { background: rgba(60, 40, 20, 0.3); border-radius: 3px; }
 .panel.right { right: 16px; width: 324px; }
 
 .card {
