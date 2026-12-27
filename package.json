@@ -1,0 +1,13 @@
+{
+  "name": "yingxian-pagoda-3d",
+  "version": "0.1.0",
+  "description": "应县木塔（佛宫寺释迦塔）营造过程 3D 交互可视化 · 时间轴工序 × 结构拆解 × 参数化斗拱",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>应县木塔 · 营造 | 3D 交互可视化</title>
+  <meta name="description" content="应县木塔（佛宫寺释迦塔）营造过程的 3D 交互可视化：时间轴营造工序、逐层结构拆解、参数化斗拱。" />
+  <link rel="stylesheet" href="./src/ui/styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/three.module.js",
+      "three/addons/": "./vendor/three/addons/"
+    }
+  }
+  </script>
+  <script>
+    // 调试：收集运行期错误，便于在控制台 / 自动化中查看（window.__errs）
+    window.__errs = [];
+    window.addEventListener('error', (e) => window.__errs.push(String(e.message || e) + '\n' + (e.error && e.error.stack ? e.error.stack : '')));
+    window.addEventListener('unhandledrejection', (e) => window.__errs.push('rejection: ' + String((e.reason && e.reason.message) || e.reason)));
+  </script>
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="labels"></div>
+  <div id="hud"></div>
+  <div id="tooltip"></div>
+  <div id="loading">
+    <div class="inner">
+      <div class="seal">塔</div>
+      <div>正在搭建应县木塔…</div>
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
